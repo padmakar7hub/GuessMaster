@@ -1,12 +1,20 @@
 {
-  "background_color": "#4c00ff",
-  "dir": "ltr",
-  "display": "standalone",
-  "name": "padmakar7hub.github",
-  "orientation": "any",
-  "scope": "/",
+  "name": "Guess Master",
   "short_name": "GuessMaster",
-  "start_url": "/",
+  "id": "./",
+  "description": "Fun guessing game with Number, Word and Picture challenges",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#160d2b",
   "theme_color": "#160d2b",
-  "description": "fun guessing game with Number, Word and Picture challenges"
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
 }
