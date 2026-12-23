@@ -1,4 +1,4 @@
-{
+
   "id": "./",
   "name": "Guess Master",
   "short_name": "GuessMaster",
@@ -19,8 +19,4 @@
     {
       "src": "./Launchreicon 512×512.png",
       "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
-  ]
-}
+      "type": "image/png"
